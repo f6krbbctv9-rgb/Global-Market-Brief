@@ -29,6 +29,7 @@ def classify(x):
     if not has('|'.join(P1[:1]+P1[2:]+[P2,P3,ECON,POWER,AUTO]),t):return
     if has('eu|uk',t) and has('tariffs?',t) and has('export|import',t):return 'macro'
     if has('export.control|export ban|copper|trade truce|trade deal|road link',t):return 'macro'
+    if has('car registrations|partnership|joint venture|plant closure|sales report',t) and (has(AUTO,t) or c=='auto'):return 'auto'
     if has('battery|batteries|harness|high.voltage|charger|charging|busbar|inverter|800v|phev',t) and has('ev|electric|car|battery|automotive|volkswagen|bmw|porsche|jaguar|tesla|byd|nio|bus|truck|wiring',t):return 'electrification'
     if c in ('auto','electrification') or has(AUTO,t):
         if has(POWER,t) and not has(r'car sales|market share|registrations|bankruptcy|layoffs?|profit|earnings',t):return 'electrification'
@@ -61,6 +62,14 @@ def score(x,confirmed=False,novel=True):
 
 def same(a,b):
     if a['url'].split('?')[0]==b['url'].split('?')[0]:return True
+    # Cluster recurring data releases and policy decisions across differently worded headlines.
+    themes=['inflation|consumer prices|price pressures','bond yields?|government bonds?',
+            'trade deals?|free trade agreement|fta','chip export|chip bill|export control','car registrations?|auto sales|car sales',
+            'rate (cut|increase|decision|hike)|interest rates?','gdp|gross domestic product']
+    markets=['china|chinese','india|rbi','us\b|united states|fed\b','uk\b|british','euro|ecb|eu\b','japan|boj','german']
+    def shared(patterns):
+        return any(all(has(p,x['headline']) for x in (a,b)) for p in patterns)
+    if shared(themes) and shared(markets):return True
     x,y=[words(r['headline'])-set('news says stocks market latest report world week falls rises'.split()) for r in (a,b)]
     return len(x&y)>=3 and len(x&y)>=.55*min(len(x),len(y))
 def company(t):

@@ -13,6 +13,18 @@ def example():
     return assemble(END,reviewed(),"2026-12-21T06:08:00+01:00")
 
 class Indicators(TestCase):
+    def test_market_calendar(self):
+        from weekly import close_day
+        for k in ('stoxx','sp500'):
+            self.assertTrue(close_day(k,day('2026-12-31')))
+            self.assertFalse(close_day(k,day('2027-01-01')))
+            self.assertFalse(close_day(k,day('2026-12-30')))
+        self.assertTrue(close_day('nifty',day('2027-01-01')))
+        self.assertFalse(close_day('nifty',day('2026-12-31')))
+        for k in MARKETS:
+            self.assertTrue(close_day(k,day('2027-03-25')))
+            self.assertFalse(close_day(k,day('2027-01-07')))
+
     def test_calendar(self):
         for d,w in [("2026-12-27","2026-12-20"),("2026-12-28","2026-12-27"),
                     ("2026-03-30","2026-03-29"),("2026-10-26","2026-10-25"),("2027-01-01","2026-12-27")]:

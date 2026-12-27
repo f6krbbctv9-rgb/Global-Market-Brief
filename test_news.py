@@ -33,6 +33,9 @@ class News(TestCase):
     def test_numeric(self):
         with self.assertRaisesRegex(ValueError,'figure'):
             facts(['Investment reached 5 billion this year.','Revenue grew at the factory in Europe.','The company signed the deal last year.'],'Investment reached 5 million.')
+    def test_number_context(self):
+        with self.assertRaisesRegex(ValueError,'out of context'):
+            facts(['Investment reached 5 billion this year.','Revenue grew at the factory in Europe.','The company signed the deal last year.'],'Oil sales fell to 5 billion. Energy prices dropped. Currency markets moved. Investment reached 3 billion this year.')
     def test_shortfall(self):
         with self.assertRaisesRegex(ValueError,'Insufficient'):news.select([])
     def test_append_only(self):
@@ -41,3 +44,14 @@ class News(TestCase):
         with self.assertRaises(FileExistsError):news.publish(json.loads(raw))
         self.assertEqual(p.read_bytes(),raw)
 
+    def test_group_releases(self):
+        self.assertTrue(same(dict(headline='RBI warns about inflation in its December bulletin',url='1'),dict(headline='Food price pressures spread across India',url='2')))
+        self.assertFalse(same(dict(headline='RBI warns about inflation in its December bulletin',url='1'),dict(headline='New consumer prices report for Japan',url='2')))
+    def test_replay(self):
+        from rank import ranked
+        data=json.loads(Path('archive/2026-12-21.json').read_bytes())
+        items=[dict(s,section=c['id'],digest=s['evidenceHash']) for c in data['categories'] for s in c['stories']]
+        with patch('news.get',side_effect=lambda x:x):
+            groups=news.select(items,writer=lambda x:x['summary'])
+        self.assertEqual({k:len(v) for k,v in groups.items()},news.COUNTS)
+        self.assertEqual({x['url'] for group in groups.values() for x in group},{x['url'] for x in items})

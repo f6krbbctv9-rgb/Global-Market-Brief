@@ -67,9 +67,8 @@ def select(pool,writer=summarize):
     publishers=Counter()
     companies=Counter()
     selected=[]
-    available=[]
     def eligible(x):
-        return (publishers[domain(x['url'])]<5 and (not company(x['headline']) or companies[company(x['headline'])]<2) and
+        return (publishers[domain(x['url'])]<6 and (not company(x['headline']) or companies[company(x['headline'])]<2) and
                 not any(same(x,p) for p in selected))
     # Bound publisher traffic and model time. Process thin sections first.
     sections=sorted(COUNTS,key=lambda c:sum(x['section']==c for x in pool)/COUNTS[c])

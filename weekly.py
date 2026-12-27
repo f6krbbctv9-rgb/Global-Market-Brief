@@ -3,6 +3,19 @@ from indicators import *
 import argparse, logging, os
 from build import build
 
+# Only accept non-Friday closes when a known holiday directly follows the close.
+# https://www.nyse.com/trade/hours-calendars
+# https://www.stoxx.com/document/News/2026/December/DDN_STOXX_Dissemination_Calendar_2027.pdf
+# https://nsearchives.nseindia.com/content/circulars/CMTR78111.pdf
+FRIDAY_CLOSURES={
+    'sp500':{'2027-01-01','2027-03-26','2027-06-18','2027-12-24'},
+    'stoxx':{'2027-01-01','2027-03-26'},
+    'nifty':{'2027-03-26'}  # Require the actual special trading close on Diwali.
+}
+def close_day(k,d):
+    friday=d+timedelta(days=4-d.weekday())
+    return d==friday-timedelta(days=int(str(friday) in FRIDAY_CLOSURES[k]))
+
 def assemble(end,records,stamp):
     rows=[make_row(k,records,end) for k in IDS]
     return dict(weekStart=str(end-timedelta(days=6)),weekEnd=str(end),updatedAt=stamp,rows=rows)
@@ -72,9 +85,9 @@ def run(check=False,baseline=False):
         for name,group in results.items():
             print(name,len(group),"observations through",end)
             live.extend(group)
-        # No holiday inference from missing files. Require a reviewed close for non-Friday sessions.
+        # Missing files alone never prove a market holiday.
         for r in live:
-            if r["id"] in MARKETS and day(r["date"]).weekday()!=4:
+            if r["id"] in MARKETS and not close_day(r['id'],day(r['date'])):
                 if not any(x["id"]==r["id"] and r["date"]==x["date"] for x in records): continue
             records.append(r)
     s=assemble(end,records,datetime.now(BERLIN).isoformat(timespec="seconds"))

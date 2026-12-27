@@ -27,6 +27,12 @@ def facts(lines,body):
     # Do not silently turn a reported plan or estimate into a settled fact.
     if re.search(r'\b(expected|expects|reportedly|estimated|plans to|projected|report[s]? that|according to|reported|could|may)\b',body[:750],re.I):
         require(re.search(r'\b(said|according|estimated|reported|reportedly|says|plans?|expects?|expected|could|may|aims?|projected|would|intends?|proposed|estimates?)\b',out,re.I),'Attribution lost')
+    # A number elsewhere in an article is insufficient evidence for the claim.
+    spans=re.split(r'(?<=[.!?])\s+(?=[A-Z])',body)
+    windows=[' '.join(spans[i:i+2]) for i in range(len(spans))]
+    for line in lines:
+        if nums(line):
+            require(any(nums(line)<=nums(part) and len(words(part)&words(line))>=max(2,.35*len(words(line))) for part in windows),'Figures out of context')
     src=words(body)
     for s in lines:
         require(len(words(s)&src)>=max(2,len(words(s))*.44),'Unsupported assertion')
@@ -36,7 +42,7 @@ def facts(lines,body):
 def summarize(x):
     body=' '.join(x['body'])[:2200]
     data=dict(title=x['headline'],article=body)
-    out=ask('Write a JSON array of exactly 3 distinct complete English sentences. Paraphrase the event, a concrete detail and context, each 10–20 words ending with a period. Use only explicit article facts. Preserve attribution, dates, uncertainty, units and exact numbers. No inference, advice or copied sentences. Return [] if unclear, irrelevant, speculative, or truncated before enough facts.',data,185)
+    out=ask('Write a JSON array of exactly 3 distinct complete English sentences. Paraphrase the event, a concrete detail and context, each 10–20 words ending with a period. Use only explicit article facts. Preserve attribution, dates, uncertainty, units and exact numbers. No inference, advice or copied sentences. Return [] if unclear, irrelevant, speculative, or truncated before enough facts. Keep each claim close to one source sentence. Never round, convert, calculate or add dates. Preserve year-to-date periods.',data,185)
     lines=json.loads(out[out.index('['):out.rindex(']')+1])
     facts(lines,body)
     answer=ask('Audit all three proposed sentences against article text. Reject any unsupported fact, incorrect actor, time, number, unit, causation, certainty, unattributed prediction or contradiction. Reject unrelated stories. Return exactly PASS only if all claims are explicitly supported. Otherwise return FAIL.',dict(data,sentences=lines),8)
