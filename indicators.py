@@ -11,10 +11,10 @@ BERLIN = ZoneInfo("Europe/Berlin")
 IDS = "us_cpi us_rate us_gdp us_pmi eu_cpi eu_rate eu_gdp eu_pmi in_cpi in_rate in_gdp in_pmi sp500 nifty stoxx eu_reg de_reg eu_bev eu_phev cn_nev de_pmi".split()
 MARKETS = {"sp500","nifty","stoxx"}
 HOSTS = {
-    "us_cpi":"bls.gov", "us_rate":"federalreserve.gov", "us_gdp":"fred.stlouisfed.org ec.europa.eu",
+    "us_cpi":"bls.gov mql5.com", "us_rate":"federalreserve.gov", "us_gdp":"fred.stlouisfed.org ec.europa.eu",
     "eu_cpi":"ec.europa.eu", "eu_rate":"ecb.europa.eu", "eu_gdp":"ec.europa.eu",
     "in_cpi":"pib.gov.in mospi.gov.in","in_gdp":"pib.gov.in mospi.gov.in","in_rate":"rbi.org.in caalley.com",
-    "sp500":"apnews.com", "stoxx":"investing.com stoxx.com", "nifty":"investing.com nseindia.com",
+    "sp500":"apnews.com investech.com", "stoxx":"investing.com stoxx.com", "nifty":"investing.com nseindia.com",
     "cn_nev":"cnevpost.com cpcaauto.com","de_reg":"vdik.de kba.de",
     **{k:"acea.auto" for k in ("eu_bev","eu_phev","eu_reg")},
     **{k:"spglobal.com mql5.com cmegroup.com advisorperspectives.com investing.com" for k in IDS if k.endswith("_pmi")}}

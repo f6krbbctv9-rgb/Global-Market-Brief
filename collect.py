@@ -286,4 +286,41 @@ def collect(end):
         jobs[k]=lambda k=k,c=c:final_pmi(k,c)
     with ThreadPoolExecutor(max_workers=5) as pool:
         results=list(pool.map(lambda name: attempted(name,jobs[name]),jobs))
-    return {name:[r for r in rows if day(r["date"])<=end] for name,rows in zip(jobs,results)}
+    results=dict(zip(jobs,results))
+    for key,backup in [("us_cpi",cpi_backup),("sp500",sp_backup)]:
+        eligible=[r for group in results.values() for r in group if r["id"]==key and day(r["date"])<=end]
+        if not any((end-day(r["date"])).days<= (6 if key=="sp500" else 30) for r in eligible):
+            results[key+" secondary"]=attempted(key,backup)
+
+    return {name:[r for r in rows if day(r["date"])<=end] for name,rows in results.items()}
+
+def cpi_backup():
+    from datetime import timezone
+    u="https://www.mql5.com/en/economic-calendar/united-states/consumer-price-index-yy"
+    page=doc(u)
+    title=text(page.find(".//title"))
+    require(title.startswith("CPI y/y ") and "United States" in title,"Wrong CPI measure")
+    rows=[]
+    for item in page.xpath('//*[@id="eventHistory"]/*')[:5]:
+        p=text(item.xpath('./div[@class="event-table-history__period"]')[0])
+        values=item.xpath('./div[contains(@class,"event-table-history__actual")]/span')
+        if not values or not re.fullmatch(r"-?\d+\.\d%",text(values[0])): continue
+        stamp=item.xpath('./div[@class="event-table-history__date"]/@data-date')[0]
+        d=datetime.fromtimestamp(int(stamp)/1000,timezone.utc).date()
+        if parse_date("1 "+p).strftime("%Y-%m")!=prev(d): continue
+        rows.append(record("us_cpi",prev(d),d,text(values[0])[:-1],"BLS via MQL5",u))
+    return evidence(rows,fetch(u))
+
+def sp_backup():
+    u="https://www.investech.com/daily-data/"
+    tables=[t for t in doc(u).xpath("//table") if text(t).startswith("DATE S&P 500 NASDAQ DJIA ")]
+    require(len(tables)==1,"Unexpected daily index table")
+    rows=[]
+    for tr in tables[0].xpath(".//tr[td]"):
+        cells=tr.xpath("./td")
+        if len(cells)<3 or not re.fullmatch(r"[A-Za-z]{3} \d{1,2}, 20\d\d",text(cells[0])): continue
+        d=parse_date(text(cells[0]))
+        amount=text(cells[1])
+        require(re.fullmatch(r"[\d,]+\.\d{2}",amount),"Missing index close")
+        rows.append(record("sp500",d,d,amount.replace(",",""),"InvesTech Research",u))
+    return evidence(rows,fetch(u))
