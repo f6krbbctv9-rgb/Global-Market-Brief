@@ -1,0 +1,571 @@
+{
+  "weekStart": "2026-12-21",
+  "weekEnd": "2026-12-27",
+  "updatedAt": "2026-12-28T00:34:53+01:00",
+  "rows": [
+    {
+      "id": "us_cpi",
+      "latest": {
+        "id": "us_cpi",
+        "period": "2026-11",
+        "date": "2026-12-10",
+        "value": "3.7",
+        "source": "US BLS",
+        "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+        "effective": null,
+        "checkedThisRun": true,
+        "verificationHash": "c2695ca1b91c7db17593d57c91713566b9d3a89ad6665a96ca060413f10f7c73"
+      },
+      "previous": {
+        "id": "us_cpi",
+        "period": "2026-09",
+        "date": "2026-10-14",
+        "value": "3.7",
+        "source": "US BLS",
+        "url": "https://www.bls.gov/news.release/archives/cpi_10142026.htm",
+        "effective": null,
+        "checkedThisRun": true,
+        "verificationHash": "59b3b9a859f0788d4e1e43c2c3bf225aa5b686346f9123ec9ea697e1a460f034"
+      },
+      "change": "0.00",
+      "note": "October 2026 YoY unavailable because October 2025 survey data were missing. September is the last comparable month."
+    },
+    {
+      "id": "us_rate",
+      "latest": {
+        "id": "us_rate",
+        "period": "2026-12-09",
+        "date": "2026-12-09",
+        "value": "4.25",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?v=2",
+        "effective": null,
+        "checkedThisRun": true,
+        "verificationHash": "0ff1fd98e62e3417f94e9a96d08e2ab581de096b03873cdf224593b2830a6dfe"
+      },
+      "previous": {
+        "id": "us_rate",
+        "period": "2026-10-28",
+        "date": "2026-10-28",
+        "value": "4",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm?check=1",
+        "effective": null,
+        "checkedThisRun": true,
+        "verificationHash": "320aa229a9f4490e0a7a4e4a254c3894990cbe3eb8319d105c9d85719d150e5d"
+      },
+      "change": "25.00",
+      "note": "Upper bound at the last two decisions."
+    },
+    {
+      "id": "us_gdp",
+      "latest": {
+        "id": "us_gdp",
+        "period": "2026-07",
+        "date": "2026-12-07",
+        "value": "2.3",
+        "source": "Eurostat · US GDP",
+        "url": "https://ec.europa.eu/eurostat/product?code=2-07122026-ap",
+        "effective": null,
+        "contentHash": "222a2ea9d0ca191c1f629c97ec3938c1033b712963712fefe1c288c79b3750f3",
+        "checkedThisRun": true,
+        "verificationHash": "6e8cea1c21d983b29f0ed85185612a38dc934e4b6302afdad68a13cab6066f4f"
+      },
+      "previous": {
+        "id": "us_gdp",
+        "period": "2026-04",
+        "date": "2026-12-07",
+        "value": "2.2",
+        "source": "Eurostat · US GDP",
+        "url": "https://ec.europa.eu/eurostat/product?code=2-07122026-ap",
+        "effective": null,
+        "contentHash": "222a2ea9d0ca191c1f629c97ec3938c1033b712963712fefe1c288c79b3750f3",
+        "checkedThisRun": true,
+        "verificationHash": "6e8cea1c21d983b29f0ed85185612a38dc934e4b6302afdad68a13cab6066f4f"
+      },
+      "change": "0.10",
+      "note": "US real GDP YoY. Dates identify the published data vintage. US row from Eurostat. US revisions may appear later."
+    },
+    {
+      "id": "us_pmi",
+      "latest": {
+        "id": "us_pmi",
+        "period": "2026-11",
+        "date": "2026-12-01",
+        "value": "53.8",
+        "source": "S&P Global via Advisor Perspectives",
+        "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/01/sp-global-manufacturing-pmi-november-2026",
+        "effective": null,
+        "checkedThisRun": true,
+        "verificationHash": "ae725201e3febae2d5bdfb2f348fad02fd37ebdbec4be65cedf40c080db84c38"
+      },
+      "previous": {
+        "id": "us_pmi",
+        "period": "2026-10",
+        "date": "2026-11-02",
+        "value": "54.9",
+        "source": "S&P Global via CME",
+        "url": "https://www.cmegroup.com/education/events/econoday/671324",
+        "effective": null,
+        "checkedThisRun": false
+      },
+      "change": "-1.10",
+      "note": ""
+    },
+    {
+      "id": "eu_cpi",
+      "latest": {
+        "id": "eu_cpi",
+        "period": "2026-11",
+        "date": "2026-12-17",
+        "value": "3.7",
+        "source": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-17122026-ap",
+        "effective": null,
+        "checkedThisRun": true,
+        "verificationHash": "223f53dfd168ef4dc5beffb96e100483133e3bac1555a9fb294c7c20b1f83002"
+      },
+      "previous": {
+        "id": "eu_cpi",
+        "period": "2026-10",
+        "date": "2026-11-18",
+        "value": "4",
+        "source": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-18112026-ap",
+        "effective": null,
+        "checkedThisRun": false
+      },
+      "change": "-0.30",
+      "note": ""
+    },
+    {
+      "id": "eu_rate",
+      "latest": {
+        "id": "eu_rate",
+        "period": "2026-12-17",
+        "date": "2026-12-17",
+        "value": "2.75",
+        "source": "ECB",
+        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html?date=20261217",
+        "effective": "2026-12-23",
+        "checkedThisRun": true,
+        "verificationHash": "3e184d057192a4480cfd313033239314465ff2be3fdaa2a6b88dcb948bca9bb0"
+      },
+      "previous": {
+        "id": "eu_rate",
+        "period": "2026-10-29",
+        "date": "2026-10-29",
+        "value": "2.5",
+        "source": "ECB",
+        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html?trk=article-ssr-frontend-pulse_little-text-block",
+        "effective": null,
+        "checkedThisRun": true,
+        "verificationHash": "d8ecc49ecfecfcad90ffe48a64307ade895439103a883996ec13ab5bb23008b4"
+      },
+      "change": "25.00",
+      "note": "Deposit facility, by decision date. Effective 2026-12-23."
+    },
+    {
+      "id": "eu_gdp",
+      "latest": {
+        "id": "eu_gdp",
+        "period": "2026-07",
+        "date": "2026-12-07",
+        "value": "1.3",
+        "source": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-07122026-ap",
+        "effective": null,
+        "checkedThisRun": true,
+        "verificationHash": "6e8cea1c21d983b29f0ed85185612a38dc934e4b6302afdad68a13cab6066f4f"
+      },
+      "previous": {
+        "id": "eu_gdp",
+        "period": "2026-04",
+        "date": "2026-09-07",
+        "value": "1.2",
+        "source": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-07092026-ap",
+        "effective": null,
+        "checkedThisRun": false
+      },
+      "change": "0.10",
+      "note": "Seasonally adjusted real GDP, year on year."
+    },
+    {
+      "id": "eu_pmi",
+      "latest": {
+        "id": "eu_pmi",
+        "period": "2026-11",
+        "date": "2026-12-01",
+        "value": "53",
+        "source": "S&P Global via Reuters",
+        "url": "https://www.investing.com/news/economy-news/euro-zone-manufacturing-growth-at-412year-high-in-november-but-supply-strains-push-up-prices-pmi-shows-5057777",
+        "effective": null,
+        "checkedThisRun": true,
+        "verificationHash": "c86546f7edb1c5dfcba8532628b6dc279497c44dfb25499a8f581e0157e6e989"
+      },
+      "previous": {
+        "id": "eu_pmi",
+        "period": "2026-10",
+        "date": "2026-11-02",
+        "value": "52.7",
+        "source": "S&P Global via CME",
+        "url": "https://www.cmegroup.com/education/events/econoday/674812",
+        "effective": null,
+        "checkedThisRun": true,
+        "verificationHash": "c86546f7edb1c5dfcba8532628b6dc279497c44dfb25499a8f581e0157e6e989"
+      },
+      "change": "0.30",
+      "note": ""
+    },
+    {
+      "id": "in_cpi",
+      "latest": {
+        "id": "in_cpi",
+        "period": "2026-11",
+        "date": "2026-12-14",
+        "value": "6.17",
+        "source": "Government of India · PIB",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349348&lang=1&reg=6",
+        "effective": null,
+        "checkedThisRun": true,
+        "verificationHash": "3f1576eba60de5aa1182c223f0407c2866a640e4818ce32a4a2c59aa9033b65b"
+      },
+      "previous": {
+        "id": "in_cpi",
+        "period": "2026-10",
+        "date": "2026-12-14",
+        "value": "6.09",
+        "source": "Government of India · PIB",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349348&lang=1&reg=6",
+        "effective": null,
+        "checkedThisRun": true,
+        "verificationHash": "3f1576eba60de5aa1182c223f0407c2866a640e4818ce32a4a2c59aa9033b65b"
+      },
+      "change": "0.08",
+      "note": "Provisional latest and final prior CPI from one release."
+    },
+    {
+      "id": "in_rate",
+      "latest": {
+        "id": "in_rate",
+        "period": "2026-12-04",
+        "date": "2026-12-04",
+        "value": "6",
+        "source": "Reserve Bank of India",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13775",
+        "effective": null,
+        "checkedThisRun": true,
+        "verificationHash": "0c939d079658f266869fe8d1a98c89f2814cd9dc94768a6b600276978e15807c"
+      },
+      "previous": {
+        "id": "in_rate",
+        "period": "2026-10-07",
+        "date": "2026-10-07",
+        "value": "5.5",
+        "source": "Reserve Bank of India",
+        "url": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13727&Mode=0",
+        "effective": null,
+        "checkedThisRun": true,
+        "verificationHash": "422b4972ff234e2356e327e6aa7e6cb41e2a3bc447d6bb6b367b790899c50384"
+      },
+      "change": "50.00",
+      "note": "RBI policy repo rate."
+    },
+    {
+      "id": "in_gdp",
+      "latest": {
+        "id": "in_gdp",
+        "period": "2026-07",
+        "date": "2026-11-30",
+        "value": "7.9",
+        "source": "Government of India · PIB",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343758&lang=1&reg=48",
+        "effective": null,
+        "checkedThisRun": true,
+        "verificationHash": "141567c641958ec63093b2b9cb535fca2187c9ef4c6985013a01eea76fd11f5d"
+      },
+      "previous": {
+        "id": "in_gdp",
+        "period": "2026-04",
+        "date": "2026-08-31",
+        "value": "7.8",
+        "source": "Government of India · PIB",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2304949&lang=1&reg=48",
+        "effective": null,
+        "checkedThisRun": false
+      },
+      "change": "0.10",
+      "note": "Real GDP, constant prices. Indian fiscal quarters."
+    },
+    {
+      "id": "in_pmi",
+      "latest": {
+        "id": "in_pmi",
+        "period": "2026-11",
+        "date": "2026-12-01",
+        "value": "55.7",
+        "source": "S&P Global via Investing.com",
+        "url": "https://www.investing.com/news/economic-indicators/india-manufacturing-pmi-hits-9month-high-of-557-in-november-93CH-5057478",
+        "effective": null,
+        "checkedThisRun": true,
+        "verificationHash": "41e2320972c411796ee52e2098fe3fd29dcec13e27709d8d0145e611d0098e70"
+      },
+      "previous": {
+        "id": "in_pmi",
+        "period": "2026-10",
+        "date": "2026-11-02",
+        "value": "54.7",
+        "source": "S&P Global via Investing.com",
+        "url": "https://www.investing.com/news/economic-indicators/india-manufacturing-pmi-eases-in-october-on-weaker-demand-4989864",
+        "effective": null,
+        "checkedThisRun": true,
+        "verificationHash": "41e2320972c411796ee52e2098fe3fd29dcec13e27709d8d0145e611d0098e70"
+      },
+      "change": "1.00",
+      "note": ""
+    },
+    {
+      "id": "sp500",
+      "latest": {
+        "id": "sp500",
+        "period": "2026-12-24",
+        "date": "2026-12-24",
+        "value": "7430.93",
+        "source": "Associated Press",
+        "url": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023",
+        "effective": null,
+        "checkedThisRun": true,
+        "verificationHash": "d6c044793b7e1def9b5cef9e10501e6ba73b2c41c126a58c12dc8194aafa3dc1"
+      },
+      "previous": {
+        "id": "sp500",
+        "period": "2026-12-18",
+        "date": "2026-12-18",
+        "value": "7301.33",
+        "source": "Associated Press",
+        "url": "https://apnews.com/article/d4b680a5fa081093dd08a4b022ae55ac",
+        "effective": null,
+        "checkedThisRun": true,
+        "verificationHash": "490854a655344381e814c6fcb7cc422930d22ddd41f7ef60ebf286c5cb953521"
+      },
+      "change": "1.78",
+      "note": ""
+    },
+    {
+      "id": "nifty",
+      "latest": {
+        "id": "nifty",
+        "period": "2026-12-24",
+        "date": "2026-12-24",
+        "value": "25280.40",
+        "source": "NSE",
+        "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_24122026.csv",
+        "effective": null,
+        "checkedThisRun": true,
+        "verificationHash": "add8eda0d6899ec30943be1a70ded9ca73a0fe00d311b61101827b6d43df9248"
+      },
+      "previous": {
+        "id": "nifty",
+        "period": "2026-12-18",
+        "date": "2026-12-18",
+        "value": "25728.55",
+        "source": "NSE",
+        "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_18122026.csv",
+        "effective": null,
+        "checkedThisRun": true,
+        "verificationHash": "c116234af1ad2ba34e262492371537ddcc9cf4ca6427bcca3dbd62f7ffe74d95"
+      },
+      "change": "-1.74",
+      "note": ""
+    },
+    {
+      "id": "stoxx",
+      "latest": {
+        "id": "stoxx",
+        "period": "2026-12-24",
+        "date": "2026-12-24",
+        "value": "658.61",
+        "source": "STOXX",
+        "url": "https://stoxx.com/document/Indices/Current/HistoricalData/h_3msxxp.txt",
+        "effective": null,
+        "checkedThisRun": true,
+        "verificationHash": "0a5cc2a90384da7fa8c787f62f33a3a26de1f628cd259458f2a0f649d21fd321"
+      },
+      "previous": {
+        "id": "stoxx",
+        "period": "2026-12-18",
+        "date": "2026-12-18",
+        "value": "643.73",
+        "source": "STOXX",
+        "url": "https://stoxx.com/document/Indices/Current/HistoricalData/h_3msxxp.txt",
+        "effective": null,
+        "checkedThisRun": true,
+        "verificationHash": "0a5cc2a90384da7fa8c787f62f33a3a26de1f628cd259458f2a0f649d21fd321"
+      },
+      "change": "2.31",
+      "note": ""
+    },
+    {
+      "id": "eu_reg",
+      "latest": {
+        "id": "eu_reg",
+        "period": "2026-11",
+        "date": "2026-12-22",
+        "value": "7.8",
+        "source": "ACEA",
+        "url": "https://www.acea.auto/files/Press_release_car_registrations_November_2026.pdf#page=3",
+        "effective": null,
+        "checkedThisRun": true,
+        "verificationHash": "ec60b7eccff86b50496084f817f09044d9b9d5bc1e1016a04dda70a2784c4989"
+      },
+      "previous": {
+        "id": "eu_reg",
+        "period": "2026-10",
+        "date": "2026-11-24",
+        "value": "2.6",
+        "source": "ACEA",
+        "url": "https://www.acea.auto/files/Press_release_car_registrations_October_2026.pdf#page=3",
+        "effective": null,
+        "checkedThisRun": true,
+        "verificationHash": "96b520fd2a2051f7973bd62dc92e83be99c25133335ea143bf960cecb9c9c70f"
+      },
+      "change": "5.20",
+      "note": "EU only, monthly change from the same month last year."
+    },
+    {
+      "id": "de_reg",
+      "latest": {
+        "id": "de_reg",
+        "period": "2026-11",
+        "date": "2026-12-03",
+        "value": "4.4",
+        "source": "VDIK",
+        "url": "https://www.vdik.de/2026/vdik-elektroautos-erreichen-im-november-neuen-rekordmarktanteil/",
+        "effective": null,
+        "checkedThisRun": true,
+        "verificationHash": "9655cb17f430b56513b66f7211779c5bab79e73d3fd16f9e250459b719ec6afa"
+      },
+      "previous": {
+        "id": "de_reg",
+        "period": "2026-10",
+        "date": "2026-11-04",
+        "value": "1.7",
+        "source": "VDIK",
+        "url": "https://www.vdik.de/2026/internationale-marken-wachsen-fast-doppelt-so-stark-wie-der-pkw-markt/",
+        "effective": null,
+        "checkedThisRun": true,
+        "verificationHash": "54b548a023504edeeff825dcb02cdee9be40988b9b7f47ca7f9b456064a278f8"
+      },
+      "change": "2.70",
+      "note": "German passenger cars, change from the same month last year."
+    },
+    {
+      "id": "eu_bev",
+      "latest": {
+        "id": "eu_bev",
+        "period": "2026-11",
+        "date": "2026-12-22",
+        "value": "24.2",
+        "source": "ACEA",
+        "url": "https://www.acea.auto/files/Press_release_car_registrations_November_2026.pdf",
+        "effective": null,
+        "checkedThisRun": true,
+        "verificationHash": "ec60b7eccff86b50496084f817f09044d9b9d5bc1e1016a04dda70a2784c4989"
+      },
+      "previous": {
+        "id": "eu_bev",
+        "period": "2026-10",
+        "date": "2026-11-24",
+        "value": "23.4",
+        "source": "ACEA",
+        "url": "https://www.acea.auto/files/Press_release_car_registrations_October_2026.pdf#page=1",
+        "effective": null,
+        "checkedThisRun": true,
+        "verificationHash": "96b520fd2a2051f7973bd62dc92e83be99c25133335ea143bf960cecb9c9c70f"
+      },
+      "change": "0.80",
+      "note": ""
+    },
+    {
+      "id": "eu_phev",
+      "latest": {
+        "id": "eu_phev",
+        "period": "2026-11",
+        "date": "2026-12-22",
+        "value": "10.2",
+        "source": "ACEA",
+        "url": "https://www.acea.auto/files/Press_release_car_registrations_November_2026.pdf",
+        "effective": null,
+        "checkedThisRun": true,
+        "verificationHash": "ec60b7eccff86b50496084f817f09044d9b9d5bc1e1016a04dda70a2784c4989"
+      },
+      "previous": {
+        "id": "eu_phev",
+        "period": "2026-10",
+        "date": "2026-11-24",
+        "value": "10.2",
+        "source": "ACEA",
+        "url": "https://www.acea.auto/files/Press_release_car_registrations_October_2026.pdf#page=1",
+        "effective": null,
+        "checkedThisRun": true,
+        "verificationHash": "96b520fd2a2051f7973bd62dc92e83be99c25133335ea143bf960cecb9c9c70f"
+      },
+      "change": "0.00",
+      "note": ""
+    },
+    {
+      "id": "cn_nev",
+      "latest": {
+        "id": "cn_nev",
+        "period": "2026-11",
+        "date": "2026-12-08",
+        "value": "72.6",
+        "source": "CPCA via CnEVPost",
+        "url": "https://cnevpost.com/2026/12/08/china-nev-retail-penetration-tops-70-first-time/?trk=public_post_comment-text",
+        "effective": null,
+        "checkedThisRun": true,
+        "verificationHash": "8cb34bbd110085a6bd81244cd1ddd941759d77f28ec607f9d28ea916f2567aca"
+      },
+      "previous": {
+        "id": "cn_nev",
+        "period": "2026-10",
+        "date": "2026-11-09",
+        "value": "67.5",
+        "source": "CPCA via CnEVPost",
+        "url": "https://cnevpost.com/2026/11/09/china-oct-2026-nev-retail-sales-cpca/",
+        "effective": null,
+        "checkedThisRun": false
+      },
+      "change": "5.10",
+      "note": "Domestic passenger-car retail sales, excluding wholesale and forecasts."
+    },
+    {
+      "id": "de_pmi",
+      "latest": {
+        "id": "de_pmi",
+        "period": "2026-11",
+        "date": "2026-12-01",
+        "value": "55.1",
+        "source": "S&P Global via Reuters",
+        "url": "https://www.investing.com/news/economic-indicators/german-manufacturing-steams-ahead-as-hiring-resumes-after-threeyear-slump--pmi-5057732",
+        "effective": null,
+        "checkedThisRun": true,
+        "verificationHash": "a8ead90358eea0c3ad1bb354b080ffbad8ca95b2ec4abac0c0f33a85d4319e0c"
+      },
+      "previous": {
+        "id": "de_pmi",
+        "period": "2026-10",
+        "date": "2026-11-02",
+        "value": "54.2",
+        "source": "S&P Global via Reuters",
+        "url": "https://www.investing.com/news/economic-indicators/german-factory-activity-expands-steadily-in-october-pmi-shows-4990296",
+        "effective": null,
+        "checkedThisRun": true,
+        "verificationHash": "a8ead90358eea0c3ad1bb354b080ffbad8ca95b2ec4abac0c0f33a85d4319e0c"
+      },
+      "change": "0.90",
+      "note": ""
+    }
+  ]
+}

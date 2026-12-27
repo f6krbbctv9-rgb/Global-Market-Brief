@@ -1,0 +1,588 @@
+{
+  "schemaVersion": 2,
+  "weekStart": "2026-12-14",
+  "weekEnd": "2026-12-20",
+  "updatedAt": "2026-12-27T02:29:04.406Z",
+  "categories": [
+    {
+      "id": "macro",
+      "stories": [
+        {
+          "headline": "Energy shock pulls central banks in different directions",
+          "date": "2026-12-18",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/business/finance/global-markets-central-banks-graphic-2026-12-18/",
+          "summary": [
+            "The ECB and Bank of Japan raised rates this week while the Bank of England held steady.",
+            "In Canada, November inflation slowed to 2.4% after the central bank raised its rate earlier in December.",
+            "The split makes local inflation and financing costs increasingly important when comparing investments across markets."
+          ]
+        },
+        {
+          "headline": "Brent settles above $90 after tanker attacks",
+          "date": "2026-12-18",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/business/energy/oil-slips-middle-east-tanker-attacks-reboot-risk-premium-2026-12-18/",
+          "summary": [
+            "Brent crude settled at $90.01 a barrel on Friday, gaining more than 6% over the week.",
+            "Maritime security sources told Reuters that at least eight tankers came under attack in the Middle East on Thursday.",
+            "Further disruption could raise freight and fuel costs for importers."
+          ]
+        },
+        {
+          "headline": "Brazil, Canada and Mexico agree to cooperate on critical minerals",
+          "date": "2026-12-15",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/americas/brazil-canada-mexico-agree-deepen-cooperation-after-g20-talks-2026-12-15/",
+          "summary": [
+            "The three governments announced a cooperation framework after talks on the sidelines of the G20 summit.",
+            "They agreed to deepen investment and trade ties, including cooperation on critical minerals.",
+            "The arrangement could give manufacturers more sourcing options if it leads to new supply contracts."
+          ]
+        },
+        {
+          "headline": "Dollar reaches a 21-month high on US rate expectations",
+          "date": "2026-12-16",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/africa/dollar-holds-ground-as-traders-brace-more-rate-rises-2026-12-16/",
+          "summary": [
+            "The dollar index reached its strongest level since March 2025.",
+            "Investors increased expectations for further American rate increases in 2027 after fresh inflation data.",
+            "A stronger dollar can tighten financial conditions for dollar-denominated borrowers and affect foreign-currency investment returns."
+          ]
+        },
+        {
+          "headline": "Chip stocks lead a three-day rebound in global equities",
+          "date": "2026-12-18",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
+          "summary": [
+            "Major stock indices closed more than 1% higher on Friday.",
+            "The Nasdaq gained 7.7% in three sessions, while the Philadelphia Semiconductor Index rose more than 15% over that stretch.",
+            "Micron bucked the rally on Friday, falling 6.2% as investors weighed export restrictions and weaker Chinese demand."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "americas",
+      "stories": [
+        {
+          "headline": "Oracle adds $115 billion to its contracted backlog in a year",
+          "date": "2026-12-14",
+          "source": "Oracle Investor Relations",
+          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/",
+          "summary": [
+            "Oracle ended its fiscal second quarter with $638 billion in remaining performance obligations, up $115 billion year over year.",
+            "It signed $42 billion in new cloud infrastructure contracts with customers including Google and Meta during the quarter.",
+            "The timing of revenue recognition and cash collection will determine how quickly these commitments benefit shareholders."
+          ]
+        },
+        {
+          "headline": "US producer inflation remains elevated despite cheaper goods",
+          "date": "2026-12-15",
+          "source": "US Bureau of Labor Statistics",
+          "url": "https://www.bls.gov/news.release/archives/ppi_12152026.htm",
+          "summary": [
+            "The producer price index for final demand decreased 0.1% in November on a seasonally adjusted basis.",
+            "Prices were still 5.7% higher than a year earlier.",
+            "Goods prices declined 1.4%, offsetting a 0.5% increase in services prices.",
+            "These data matter for corporate input costs and the Federal Reserve's assessment of inflation."
+          ]
+        },
+        {
+          "headline": "Micron posts record revenue and earnings per share",
+          "date": "2026-12-17",
+          "source": "Micron Investor Relations",
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx",
+          "summary": [
+            "Micron reported fiscal first-quarter revenue of $63.61 billion, up from $54.23 billion in the previous quarter.",
+            "Diluted earnings reached $41.19 per share under US GAAP.",
+            "Operating cash flow rose to $48.25 billion from $43.97 billion the preceding quarter.",
+            "Management expects another record quarter."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "europe",
+      "stories": [
+        {
+          "headline": "ECB raises policy rates as energy inflation persists",
+          "date": "2026-12-17",
+          "source": "European Central Bank",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html?date=20261217",
+          "summary": [
+            "The ECB announced a quarter-point increase in all three key policy rates.",
+            "The deposit rate will rise to 2.75% on 23 December.",
+            "ECB staff now project average headline inflation of 3.1% in both 2026 and 2027.",
+            "Tighter credit conditions will be particularly relevant to Europe's rate-sensitive industries and household demand."
+          ]
+        },
+        {
+          "headline": "Bank of England unexpectedly holds interest rates at 4%",
+          "date": "2026-12-17",
+          "source": "Bank of England",
+          "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+          "summary": [
+            "The Monetary Policy Committee maintained the policy rate at 4% in a narrow five-to-four vote.",
+            "The four dissenting members preferred a quarter-point increase.",
+            "The central bank anticipates inflation could approach 4% by mid-2027 as energy costs reach household bills.",
+            "The close decision reflects the difficult balance between weak economic conditions and inflation risk."
+          ]
+        },
+        {
+          "headline": "Eurozone business growth slows to a six-month low",
+          "date": "2026-12-16",
+          "source": "S&P Global Market Intelligence",
+          "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/eurozone-flash-pmi-slips-to-six-month-low-in-december-as-higher-interest-rates-take-a-growing-toll",
+          "summary": [
+            "S&P Global’s flash composite PMI slipped from 51.9 in November to 51.3 in December.",
+            "The reading still indicated expansion, at the slowest pace since June.",
+            "Slower growth could leave companies with less room to pass higher financing costs on to customers."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "stories": [
+        {
+          "headline": "India and the US announce progress on an interim trade agreement",
+          "date": "2026-12-15",
+          "source": "Government of India · PIB",
+          "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2349658&lang=1&reg=3",
+          "summary": [
+            "India and the United States said they had substantially concluded negotiations on an interim bilateral trade agreement.",
+            "India’s commerce ministry highlighted potential gains for smaller businesses and exporters.",
+            "The final terms and implementation dates will determine when companies can factor the changes into contracts."
+          ]
+        },
+        {
+          "headline": "India’s consumer inflation rises to 6.17%",
+          "date": "2026-12-14",
+          "source": "Government of India · PIB",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349348&lang=1&reg=6",
+          "summary": [
+            "India’s provisional annual inflation rate reached 6.17% in November, up from October’s final 6.09%.",
+            "Food inflation reached 9.04%.",
+            "Rural consumer prices rose 6.74% year over year, compared with 5.46% in urban areas."
+          ]
+        },
+        {
+          "headline": "India’s goods trade deficit hits a record $49.6 billion",
+          "date": "2026-12-14",
+          "source": "Business Standard",
+          "url": "https://www.business-standard.com/economy/news/india-s-trade-deficit-balloons-to-record-49-6-billion-as-imports-surge-126121401381_1.html",
+          "summary": [
+            "India imported $91.7 billion of goods in November, up 45% from a year earlier.",
+            "Exports grew 11.2% to $42.1 billion, leaving a record $49.6 billion gap.",
+            "Petroleum products, gold, silver and electronics drove much of the increase in imports."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "stories": [
+        {
+          "headline": "China’s November retail sales grow just 0.5%",
+          "date": "2026-12-16",
+          "source": "National Bureau of Statistics of China",
+          "url": "https://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966110.html",
+          "summary": [
+            "China’s retail sales rose 0.5% year over year in November.",
+            "Sales increased 1% over the first eleven months, compared with 2.8% when automobiles were excluded.",
+            "The gap suggests that car sales weighed on overall retail growth."
+          ]
+        },
+        {
+          "headline": "Bank of Japan sets overnight rate target at 1.5%",
+          "date": "2026-12-18",
+          "source": "Bank of Japan",
+          "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf#page=1",
+          "summary": [
+            "Japan’s central bank voted 7–2 to target an overnight call rate of around 1.5%.",
+            "The board also set the rate on eligible reserve balances at 1.5%.",
+            "Higher short-term yen funding costs could reduce the appeal of borrowing in yen to buy higher-yielding foreign assets."
+          ]
+        },
+        {
+          "headline": "Taiwan raises its discount rate as technology exports grow",
+          "date": "2026-12-17",
+          "source": "Central Bank of the Republic of China (Taiwan)",
+          "url": "https://www.cbc.gov.tw/en/cp-448-197377-c4caa-2.html",
+          "summary": [
+            "Taiwan’s central bank voted unanimously to raise the discount rate by 0.125 percentage points to 2.125%, effective 18 December.",
+            "The bank cited strong exports and investment linked to AI and other emerging technologies.",
+            "It reported economic growth of 14.36% year over year for the first three quarters combined."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "auto",
+      "stories": [
+        {
+          "headline": "Volkswagen clears the way for Audi’s first US plant",
+          "date": "2026-12-16",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/volkswagen-board-clears-way-audi-units-first-plant-us-2026-12-16/",
+          "summary": [
+            "Volkswagen approved plans for a $4 billion Audi factory in Georgia, Reuters reported.",
+            "Audi plans capacity of about 200,000 vehicles a year for North America.",
+            "Suppliers should check which programmes could move to local production before committing to additional capacity."
+          ]
+        },
+        {
+          "headline": "ACEA challenges proposed EU rules for vehicle incentives",
+          "date": "2026-12-15",
+          "source": "ACEA",
+          "url": "https://www.acea.auto/press-release/industrial-accelerator-act-european-parliament-fails-to-address-automotive-industrys-core-concerns/",
+          "summary": [
+            "A joint European Parliament committee adopted a compromise on the Industrial Accelerator Act on 14 December.",
+            "The European Automobile Manufacturers’ Association warned that the proposed rules could make it harder for electric vehicles to qualify for incentives.",
+            "Buyers should identify which components may need origin documentation while the legislation is still under negotiation."
+          ]
+        },
+        {
+          "headline": "US Congress approves bill to restrict Chinese vehicles for at least 15 years",
+          "date": "2026-12-17",
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/bb606b464ce9a42ec769bfee03b49dda",
+          "summary": [
+            "Congress gave final approval on Thursday to a bill that would bar Chinese vehicles from the US for at least 15 years.",
+            "Supporters cited national security and the risk of dependence on Chinese technology.",
+            "Automakers will need to check the enacted text and effective dates before changing sourcing plans."
+          ]
+        },
+        {
+          "headline": "Stellantis plans temporary stoppages at nine North American plants",
+          "date": "2026-12-15",
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/0c064fdd49c6bc2d93db840b85ecae63",
+          "summary": [
+            "Stellantis said it would start pausing production at nine assembly locations in January.",
+            "The company aims to reduce inventory and costs and bring output closer to demand.",
+            "Suppliers should check revised shipment schedules before ordering material for the affected lines."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "electrification",
+      "stories": [
+        {
+          "headline": "Electric Mercedes-AMG GLC 53 supports charging at up to 330 kW",
+          "date": "2026-12-15",
+          "source": "Mercedes-Benz Media",
+          "url": "https://media.mercedes-benz.com/en/article/024f0b46-f65e-4b34-8b1a-7cddef0868f9",
+          "summary": [
+            "The new GLC 53 uses one motor on each axle and delivers up to 500 kW combined.",
+            "Mercedes-AMG quotes a WLTP range of up to 621 kilometres and a peak charging rate of 330 kW.",
+            "The company says charging from 10% to 80% takes 22 minutes under suitable conditions."
+          ]
+        },
+        {
+          "headline": "Be.EV plans UK rollout of BYD’s battery-backed chargers",
+          "date": "2026-12-14",
+          "source": "electrive",
+          "url": "https://www.electrive.com/2026/12/14/be-ev-to-deploy-byd-flash-chargers-across-the-uk/",
+          "summary": [
+            "Be.EV plans to install BYD Flash Chargers at selected UK sites.",
+            "The equipment uses on-site battery storage to deliver peak power of up to 1,500 kW.",
+            "The charging speed a driver sees will depend on the vehicle’s power limit and battery conditions."
+          ]
+        },
+        {
+          "headline": "China installs 123.3 GWh of EV batteries in November",
+          "date": "2026-12-16",
+          "source": "electrive",
+          "url": "https://www.electrive.com/2026/12/16/china-installs-over-100-gwh-of-ev-batteries-for-the-first-time/",
+          "summary": [
+            "Chinese vehicle battery installations exceeded 100 GWh in a month for the first time, according to industry figures reported by electrive.",
+            "November installations grew 31.8% from a year earlier to 123.3 GWh.",
+            "Lithium iron phosphate batteries accounted for most of the growth."
+          ]
+        },
+        {
+          "headline": "Volkswagen reportedly adapts Chinese electronics architecture for Europe",
+          "date": "2026-12-16",
+          "source": "electrive",
+          "url": "https://www.electrive.com/2026/12/16/vw-to-adapt-china-electronic-architecture-for-europe/",
+          "summary": [
+            "Volkswagen’s board has reportedly decided to adapt its China Electronic Architecture to European requirements.",
+            "The architecture was developed with Xpeng, while the future SSP platform remains aligned with technology developed with Rivian.",
+            "The approach could alter electronics platform commonality and supplier interfaces, although the specific European vehicle applications remain uncertain."
+          ]
+        }
+      ]
+    }
+  ],
+  "executive": {
+    "markets": [
+      "The S&P 500 gained 3.33% over the week. The STOXX 600 was nearly flat and the Nifty 50 fell 0.75%. US chip shares rebounded sharply, even as Micron fell on Friday.",
+      "Brent closed above $90. The ECB and Bank of Japan tightened policy while the Bank of England held at 4% by one vote.",
+      "December factory surveys weakened in the US, eurozone and Germany but improved in India. India’s record goods trade gap and rising food prices complicate that stronger manufacturing picture."
+    ],
+    "automotive": [
+      "Audi’s proposed Georgia plant and Stellantis’ January stoppages point to different planning horizons. Review near-term shipment schedules separately from long-term localisation decisions.",
+      "EU incentive rules and US vehicle restrictions remain important for sourcing. Map component origins and track effective dates before changing supplier nominations.",
+      "China installed 123.3 GWh of vehicle batteries in November. For high-voltage systems, compare the GLC’s 330 kW vehicle limit with BYD’s 1,500 kW charger rating and validate cables and connectors against actual vehicle charging profiles."
+    ]
+  },
+  "kpis": [
+    {
+      "id": "us_cpi",
+      "value": 3.7,
+      "previous": 3.7,
+      "period": "Nov 2026",
+      "previousPeriod": "Sep 2026",
+      "date": "2026-12-10",
+      "source": "US BLS",
+      "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "previousUrl": "https://www.bls.gov/news.release/archives/cpi_10142026.htm",
+      "note": "September is the last comparable YoY reading. BLS could not publish October YoY because October 2025 survey data were missing during the funding lapse. Previous release on 2026-10-14."
+    },
+    {
+      "id": "us_rate",
+      "value": 4.25,
+      "previous": 4,
+      "period": "9 Dec 2026 decision",
+      "previousPeriod": "28 Oct 2026 decision",
+      "date": "2026-12-09",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?v=2",
+      "previousUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm?check=1",
+      "note": "Federal funds target upper bound. The range rose from 3.75–4.00% to 4.00–4.25%. Previous release on 2026-10-28."
+    },
+    {
+      "id": "us_gdp",
+      "value": 2.3,
+      "previous": 2.2,
+      "period": "Q3 2026",
+      "previousPeriod": "Q2 2026",
+      "date": "2026-11-25",
+      "source": "BEA via FRED",
+      "url": "https://fred.stlouisfed.org/release/tables?eid=13174&rid=53",
+      "previousUrl": "https://fred.stlouisfed.org/release/tables?eid=13174&rid=53",
+      "note": "BEA Table 1.1.11, line 1. Both YoY figures use the 25 November vintage, including Q2 previously published on 30 September. Previous release on 2026-09-30."
+    },
+    {
+      "id": "us_pmi",
+      "value": 52.2,
+      "previous": 53.8,
+      "period": "Dec 2026 flash",
+      "previousPeriod": "Nov 2026 final",
+      "date": "2026-12-16",
+      "source": "S&P Global via Reuters and Advisor Perspectives",
+      "url": "https://www.reuters.com/business/us-business-activity-slows-sharply-factory-output-contracts-survey-shows-2026-12-16/",
+      "previousUrl": "https://www.advisorperspectives.com/dshort/updates/2026/12/01/sp-global-manufacturing-pmi-november-2026",
+      "note": "Previous release on 2026-12-01."
+    },
+    {
+      "id": "eu_cpi",
+      "value": 3.7,
+      "previous": 4,
+      "period": "Nov 2026",
+      "previousPeriod": "Oct 2026",
+      "date": "2026-12-17",
+      "source": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-17122026-ap",
+      "previousUrl": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-18112026-ap",
+      "note": "Previous release on 2026-11-18."
+    },
+    {
+      "id": "eu_rate",
+      "value": 2.75,
+      "previous": 2.5,
+      "period": "17 Dec 2026 decision",
+      "previousPeriod": "29 Oct 2026 decision",
+      "date": "2026-12-17",
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html?date=20261217",
+      "previousUrl": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html?trk=article-ssr-frontend-pulse_little-text-block",
+      "note": "Deposit facility rate announced on 17 December, effective 23 December. The rate in force on 20 December was 2.50%. Previous release on 2026-10-29."
+    },
+    {
+      "id": "eu_gdp",
+      "value": 1.3,
+      "previous": 1.2,
+      "period": "Q3 2026",
+      "previousPeriod": "Q2 2026",
+      "date": "2026-12-07",
+      "source": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-07122026-ap",
+      "previousUrl": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-07092026-ap",
+      "note": "Previous release on 2026-09-07."
+    },
+    {
+      "id": "eu_pmi",
+      "value": 52.1,
+      "previous": 53,
+      "period": "Dec 2026 flash",
+      "previousPeriod": "Nov 2026 final",
+      "date": "2026-12-16",
+      "source": "S&P Global via Investing.com",
+      "url": "https://www.investing.com/news/economic-indicators/eurozone-pmi-slips-to-6month-low-of-513-in-december-93CH-5089277",
+      "previousUrl": "https://www.reuters.com/world/europe/euro-zone-manufacturing-growth-4-12-year-high-november-supply-strains-push-up-2026-12-01/",
+      "note": "Previous release on 2026-12-01."
+    },
+    {
+      "id": "in_cpi",
+      "value": 6.17,
+      "previous": 6.09,
+      "period": "Nov 2026",
+      "previousPeriod": "Oct 2026 final",
+      "date": "2026-12-14",
+      "source": "Government of India · PIB",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349348&lang=1&reg=6",
+      "previousUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349348&lang=1&reg=6",
+      "note": "November provisional. October final was published in the same release. Previous release on 2026-12-14."
+    },
+    {
+      "id": "in_rate",
+      "value": 6,
+      "previous": 5.5,
+      "period": "4 Dec 2026 decision",
+      "previousPeriod": "7 Oct 2026 decision",
+      "date": "2026-12-04",
+      "source": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13775",
+      "previousUrl": "https://www.rbi.org.in/scripts/bs_viewbulletin.aspx/scripts/BS_ViewBulletin.aspx?Id=24511",
+      "note": "Policy repo rate under the liquidity adjustment facility. Previous release on 2026-10-07."
+    },
+    {
+      "id": "in_gdp",
+      "value": 7.9,
+      "previous": 7.8,
+      "period": "Q2 FY 2026–27",
+      "previousPeriod": "Q1 FY 2026–27",
+      "date": "2026-11-30",
+      "source": "Government of India · PIB",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343758&lang=1&reg=48",
+      "previousUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2304949&lang=1&reg=48",
+      "note": "July–September compared with April–June. Both growth rates are year over year. Previous release on 2026-08-31."
+    },
+    {
+      "id": "in_pmi",
+      "value": 56.5,
+      "previous": 55.7,
+      "period": "Dec 2026 flash",
+      "previousPeriod": "Nov 2026 final",
+      "date": "2026-12-16",
+      "source": "HSBC/S&P Global via Business Standard",
+      "url": "https://www.business-standard.com/economy/news/india-s-flash-composite-pmi-rises-to-58-2-in-december-as-orders-pick-up-126121600274_1.html",
+      "previousUrl": "https://www.investing.com/news/economic-indicators/india-manufacturing-pmi-hits-9month-high-of-557-in-november-93CH-5057478",
+      "note": "Previous release on 2026-12-01."
+    },
+    {
+      "id": "sp500",
+      "value": 7301.33,
+      "previous": 7066.17,
+      "period": "18 Dec close",
+      "previousPeriod": "11 Dec close",
+      "date": "2026-12-18",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/d4b680a5fa081093dd08a4b022ae55ac",
+      "previousUrl": "https://apnews.com/article/33be69a04075b597a0b49321d8698ea1",
+      "note": "Previous close on 2026-12-11."
+    },
+    {
+      "id": "nifty",
+      "value": 25728.55,
+      "previous": 25921.8,
+      "period": "18 Dec close",
+      "previousPeriod": "11 Dec close",
+      "date": "2026-12-18",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/indices/s-p-cnx-nifty-historical-data",
+      "previousUrl": "https://www.investing.com/indices/s-p-cnx-nifty-historical-data",
+      "note": "Previous close on 2026-12-11."
+    },
+    {
+      "id": "stoxx",
+      "value": 643.73,
+      "previous": 643.67,
+      "period": "18 Dec close",
+      "previousPeriod": "11 Dec close",
+      "date": "2026-12-18",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/indices/stoxx-600-historical-data",
+      "previousUrl": "https://www.investing.com/indices/stoxx-600-historical-data",
+      "note": "Previous close on 2026-12-11."
+    },
+    {
+      "id": "eu_reg",
+      "value": 2.6,
+      "previous": 9.3,
+      "period": "Oct 2026",
+      "previousPeriod": "Sep 2026",
+      "date": "2026-11-24",
+      "source": "ACEA",
+      "url": "https://www.acea.auto/files/Press_release_car_registrations_October_2026.pdf#page=1",
+      "previousUrl": "https://www.acea.auto/files/Press_release_car_registrations_September_2026.pdf",
+      "note": "Monthly EU passenger car registrations, year over year. November data were released after the cutoff. Previous release on 2026-10-22."
+    },
+    {
+      "id": "de_reg",
+      "value": 4.4,
+      "previous": 1.7,
+      "period": "Nov 2026",
+      "previousPeriod": "Oct 2026",
+      "date": "2026-12-03",
+      "source": "KBA via VDIK and MarkLines",
+      "url": "https://www.vdik.de/2026/vdik-elektroautos-erreichen-im-november-neuen-rekordmarktanteil/",
+      "previousUrl": "https://www.marklines.com/en/news/353679",
+      "note": "Monthly German passenger car registrations, year over year. Previous release on 2026-11-04."
+    },
+    {
+      "id": "eu_bev",
+      "value": 23.4,
+      "previous": 22.7,
+      "period": "Jan–Oct 2026",
+      "previousPeriod": "Jan–Sep 2026",
+      "date": "2026-11-24",
+      "source": "ACEA",
+      "url": "https://www.acea.auto/files/Press_release_car_registrations_October_2026.pdf#page=1",
+      "previousUrl": "https://www.acea.auto/files/Press_release_car_registrations_September_2026.pdf",
+      "note": "Cumulative share of EU passenger car registrations since January. November data were released after the cutoff. Previous release on 2026-10-22."
+    },
+    {
+      "id": "eu_phev",
+      "value": 10.2,
+      "previous": 10.1,
+      "period": "Jan–Oct 2026",
+      "previousPeriod": "Jan–Sep 2026",
+      "date": "2026-11-24",
+      "source": "ACEA",
+      "url": "https://www.acea.auto/files/Press_release_car_registrations_October_2026.pdf#page=1",
+      "previousUrl": "https://www.acea.auto/files/Press_release_car_registrations_September_2026.pdf",
+      "note": "Cumulative share of EU passenger car registrations since January. November data were released after the cutoff. Previous release on 2026-10-22."
+    },
+    {
+      "id": "cn_nev",
+      "value": 72.6,
+      "previous": 67.5,
+      "period": "Nov 2026",
+      "previousPeriod": "Oct 2026",
+      "date": "2026-12-08",
+      "source": "CPCA via CnEVPost",
+      "url": "https://cnevpost.com/2026/12/08/china-nev-retail-penetration-tops-70-first-time/?trk=public_post_comment-text",
+      "previousUrl": "https://cnevpost.com/2026/11/09/china-oct-2026-nev-retail-sales-cpca/",
+      "note": "Passenger new-energy vehicles as a share of China’s domestic passenger car retail sales. Previous release on 2026-11-09."
+    },
+    {
+      "id": "de_pmi",
+      "value": 52.1,
+      "previous": 55.1,
+      "period": "Dec 2026 flash",
+      "previousPeriod": "Nov 2026 final",
+      "date": "2026-12-16",
+      "source": "S&P Global via Trading Economics",
+      "url": "https://tradingeconomics.com/germany/manufacturing-pmi/news/610146",
+      "previousUrl": "https://www.investing.com/news/economic-indicators/german-manufacturing-steams-ahead-as-hiring-resumes-after-threeyear-slump--pmi-5057732",
+      "note": "Previous release on 2026-12-01."
+    }
+  ]
+}

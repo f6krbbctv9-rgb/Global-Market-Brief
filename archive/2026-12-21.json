@@ -1,0 +1,632 @@
+{
+  "schemaVersion": 3,
+  "weekStart": "2026-12-21",
+  "weekEnd": "2026-12-27",
+  "updatedAt": "2026-12-28T00:42:35+01:00",
+  "method": "Source-checked launch edition",
+  "categories": [
+    {
+      "id": "macro",
+      "stories": [
+        {
+          "headline": "UK and EU agree on flexibility for EV battery sourcing",
+          "date": "2026-12-22",
+          "source": "electrive",
+          "url": "https://www.electrive.com/2026/12/22/uk-eu-to-pause-new-ev-export-tariffs/",
+          "summary": [
+            "The UK and EU agreed to ease compliance with new origin requirements for electric cars.",
+            "Manufacturers can allocate qualifying batteries proportionally across exports through the end of 2029.",
+            "That arrangement can spare vehicles a 10% tariff without requiring proof for each individual battery."
+          ],
+          "points": {
+            "impact": 30,
+            "personal": 20,
+            "scale": 15,
+            "authority": 11,
+            "longTerm": 10,
+            "corroboration": 0,
+            "novelty": 5
+          },
+          "score": 91,
+          "evidenceHash": "abdee2dd19df4a8b35d1f6e2e856b486b32f428996784132ad00f1c306ef1705",
+          "corroboration": null
+        },
+        {
+          "headline": "Copper miners commit funds despite falling prices",
+          "date": "2026-12-25",
+          "source": "CNBC US",
+          "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+          "summary": [
+            "Copper hit a one-year low in December as demand weakened in China and the dollar strengthened.",
+            "BHP and Lundin Mining approved an initial $8.7 billion for Argentina’s Vicuña project.",
+            "Developing a new mine can take more than a decade, limiting how quickly supply can respond."
+          ],
+          "points": {
+            "impact": 23,
+            "personal": 15,
+            "scale": 15,
+            "authority": 13,
+            "longTerm": 10,
+            "corroboration": 0,
+            "novelty": 5
+          },
+          "score": 81,
+          "evidenceHash": "f86ff5151735e1c03d01bc05e384d5691e40e35618e628a8e94b174c62593c8a",
+          "corroboration": null
+        },
+        {
+          "headline": "Kazakhstan starts work on a shorter China–Europe freight route",
+          "date": "2026-12-26",
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/26/kazakhstan-builds-a-new-road-link-to-strengthen-china-europe-trade",
+          "summary": [
+            "Kazakhstan launched three road projects to connect its eastern border more directly with Caspian ports.",
+            "The largest is an 800-kilometre highway between Saksaulsk and Beineu.",
+            "The projects could cut as much as 1,000 kilometres from the journey across Kazakhstan."
+          ],
+          "points": {
+            "impact": 23,
+            "personal": 18,
+            "scale": 15,
+            "authority": 13,
+            "longTerm": 6,
+            "corroboration": 0,
+            "novelty": 5
+          },
+          "score": 80,
+          "evidenceHash": "5ac88af913021ad0c725d9fa95587fd7567e61854af94e7775b93e9616bdb19d",
+          "corroboration": null
+        },
+        {
+          "headline": "US and China extend their trade truce",
+          "date": "2026-12-24",
+          "source": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+          "summary": [
+            "Washington and Beijing agreed to keep their trade truce in place for another six months.",
+            "US trade officials said the extension would help businesses avoid disruption.",
+            "China’s commerce ministry confirmed the agreement after the presidents met in Miami."
+          ],
+          "points": {
+            "impact": 23,
+            "personal": 18,
+            "scale": 15,
+            "authority": 13,
+            "longTerm": 6,
+            "corroboration": 0,
+            "novelty": 5
+          },
+          "score": 80,
+          "evidenceHash": "a3429a4743a71b83f7708274a98537957e2dabfc1358ddf094ac772774ab3905",
+          "corroboration": null
+        },
+        {
+          "headline": "Trump says he will let AI chip export bill become law",
+          "date": "2026-12-27",
+          "source": "CNBC Tech",
+          "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+          "summary": [
+            "President Trump said he would let the US bill tightening controls on advanced AI chip exports become law without signing it.",
+            "He argued that the restrictions would damage relations with China.",
+            "Beijing had threatened retaliation over the legislation."
+          ],
+          "points": {
+            "impact": 30,
+            "personal": 5,
+            "scale": 10,
+            "authority": 13,
+            "longTerm": 10,
+            "corroboration": 0,
+            "novelty": 5
+          },
+          "score": 73,
+          "evidenceHash": "b5654c3ed9a0656813faff9ee5e4fe28c1089c4275dc46ba9eb73b56561177f1",
+          "corroboration": null
+        }
+      ]
+    },
+    {
+      "id": "americas",
+      "stories": [
+        {
+          "headline": "US core PCE inflation reaches a three-year high",
+          "date": "2026-12-23",
+          "source": "CNBC US",
+          "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+          "summary": [
+            "US consumer prices measured by the PCE index rose 3.8% in November from a year earlier.",
+            "The Commerce Department revised October’s annual rate up to 3.9%.",
+            "Excluding energy and food, inflation reached 3.4%, its highest level in three years."
+          ],
+          "points": {
+            "impact": 30,
+            "personal": 18,
+            "scale": 15,
+            "authority": 13,
+            "longTerm": 10,
+            "corroboration": 0,
+            "novelty": 5
+          },
+          "score": 91,
+          "evidenceHash": "d7694193a729058cd333ea06f6cec48ef2ba60c78666eb1f7a9a32dcdd447f90",
+          "corroboration": null
+        },
+        {
+          "headline": "Nvidia’s AI investments reach at least $70 billion",
+          "date": "2026-12-23",
+          "source": "CNBC Tech",
+          "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+          "summary": [
+            "CNBC put Nvidia’s investments so far in 2026 at $70 billion or more.",
+            "Most of the capital went to businesses involved in AI.",
+            "Nvidia has also provided financial guarantees for infrastructure projects alongside its role as a chip supplier."
+          ],
+          "points": {
+            "impact": 23,
+            "personal": 18,
+            "scale": 15,
+            "authority": 13,
+            "longTerm": 10,
+            "corroboration": 0,
+            "novelty": 5
+          },
+          "score": 84,
+          "evidenceHash": "8b37c175163ab5beab4842b1a1ac883dd0092eedece9c2b3e5ffe04bcccf4734",
+          "corroboration": null
+        },
+        {
+          "headline": "Fed holds large-bank capital surcharge steady for 2027",
+          "date": "2026-12-21",
+          "source": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+          "summary": [
+            "The Federal Reserve will keep an extra capital requirement for the largest US banks at its 2026 level throughout 2027.",
+            "The revised rule takes effect on 1 January 2028.",
+            "The Fed said the interim arrangement would limit swings in required capital."
+          ],
+          "points": {
+            "impact": 23,
+            "personal": 5,
+            "scale": 15,
+            "authority": 15,
+            "longTerm": 6,
+            "corroboration": 0,
+            "novelty": 5
+          },
+          "score": 69,
+          "evidenceHash": "8d6ddb442f6fd8aad17ed08793a7beae0a18ca53a6466f80ea6a3931c5e52681",
+          "corroboration": null
+        }
+      ]
+    },
+    {
+      "id": "europe",
+      "stories": [
+        {
+          "headline": "ECB backs earlier capital buffers for banks",
+          "date": "2026-12-21",
+          "source": "ECB",
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+          "summary": [
+            "The ECB wants banks to build up extra capital gradually before a crisis hits.",
+            "Supervisors could release those buffers when a shock threatens widespread losses.",
+            "The aim is to keep credit flowing to businesses and households during periods of stress."
+          ],
+          "points": {
+            "impact": 30,
+            "personal": 18,
+            "scale": 15,
+            "authority": 15,
+            "longTerm": 10,
+            "corroboration": 0,
+            "novelty": 5
+          },
+          "score": 93,
+          "evidenceHash": "90a7a474ce88c0a26fe0fc02e15b96f5496ad310ad469a65f5997a1508893f57",
+          "corroboration": null
+        },
+        {
+          "headline": "German economy minister defends the industrial base",
+          "date": "2026-12-22",
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/22/germany-a-bit-out-of-training-but-no-case-for-restructuring-says-economy-minister",
+          "summary": [
+            "Economy Minister Katherina Reiche acknowledged Germany’s weak economic figures in an interview with Euronews.",
+            "She rejected the suggestion that the country as a whole needed restructuring.",
+            "She pointed to the many family-owned businesses among Germany’s smaller companies and their positions in global markets."
+          ],
+          "points": {
+            "impact": 23,
+            "personal": 18,
+            "scale": 15,
+            "authority": 13,
+            "longTerm": 6,
+            "corroboration": 0,
+            "novelty": 5
+          },
+          "score": 80,
+          "evidenceHash": "6b586d75c8cedf12f6f53f4d718702ae6faf2d566074ab25a726dc4a94d72380",
+          "corroboration": null
+        },
+        {
+          "headline": "Commerzbank executives offer to negotiate departures",
+          "date": "2026-12-22",
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/22/commerzbank-ceo-to-step-down-amid-takeover-by-unicredit",
+          "summary": [
+            "Four senior Commerzbank executives made binding offers to negotiate termination agreements with the supervisory board.",
+            "They include chief executive Bettina Orlopp and her deputy Michael Kotzbauer.",
+            "The move follows UniCredit gaining effective control of the German lender."
+          ],
+          "points": {
+            "impact": 23,
+            "personal": 5,
+            "scale": 10,
+            "authority": 13,
+            "longTerm": 6,
+            "corroboration": 0,
+            "novelty": 5
+          },
+          "score": 62,
+          "evidenceHash": "25738d5b225fa553dd3a154873f14028589d3e422c11b62e3365d66d70a4e7c0",
+          "corroboration": null
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "stories": [
+        {
+          "headline": "RBI bulletin flags broader inflation pressure",
+          "date": "2026-12-24",
+          "source": "Business Standard",
+          "url": "https://www.business-standard.com/economy/news/inflation-risks-deepen-but-indian-economy-remains-resilient-rbi-bulletin-126122401038_1.html",
+          "summary": [
+            "India’s central bank bulletin reported that inflation was spreading across more categories and becoming harder to dislodge.",
+            "Consumer inflation had exceeded the RBI’s 6% ceiling.",
+            "The bulletin also cited indicators of continued economic momentum in the fiscal third quarter."
+          ],
+          "points": {
+            "impact": 30,
+            "personal": 20,
+            "scale": 15,
+            "authority": 11,
+            "longTerm": 10,
+            "corroboration": 0,
+            "novelty": 5
+          },
+          "score": 91,
+          "evidenceHash": "247bcc33bf93a62a4ff2a42ad0ba713face12500b48f1b52051355dc0590b720",
+          "corroboration": null
+        },
+        {
+          "headline": "Japanese banks expand their exposure to India",
+          "date": "2026-12-23",
+          "source": "CNBC World",
+          "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+          "summary": [
+            "Major Japanese banks are investing in Indian lenders and other financial businesses.",
+            "Across all sectors, investment from Japan exceeded $7 billion from April through September.",
+            "Japan ranked third among sources of foreign direct investment in India behind Singapore and Mauritius."
+          ],
+          "points": {
+            "impact": 23,
+            "personal": 18,
+            "scale": 15,
+            "authority": 13,
+            "longTerm": 6,
+            "corroboration": 0,
+            "novelty": 5
+          },
+          "score": 80,
+          "evidenceHash": "d3b9dd08cc97448a66d889583cc2db847488a05e82c3e396e1ea4ec05b791f5a",
+          "corroboration": null
+        },
+        {
+          "headline": "Indian drone makers remain dependent on imported components",
+          "date": "2026-12-26",
+          "source": "Mint",
+          "url": "https://www.livemint.com/economy/govt-policy-push-by-indias-drone-makers-cant-break-chokehold-of-chinese-components-11798182272503.html",
+          "summary": [
+            "Indian drone manufacturers still rely heavily on imported electronics despite domestic investment.",
+            "The Drone Federation of India estimates that imports account for 80–90% of flight controllers.",
+            "Mint reported that Chinese alternatives continue to feature in defence procurement."
+          ],
+          "points": {
+            "impact": 23,
+            "personal": 18,
+            "scale": 15,
+            "authority": 11,
+            "longTerm": 6,
+            "corroboration": 0,
+            "novelty": 5
+          },
+          "score": 78,
+          "evidenceHash": "6e3128e561ad515f3d4a2e23c4ffd02fc55d3fd835985f52ecda50496af8b9f7",
+          "corroboration": null
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "stories": [
+        {
+          "headline": "Syria’s new pound weakens as prices rise",
+          "date": "2026-12-24",
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/24/year-after-syria-cuts-two-zeros-new-pound-weakens-as-inflation-hits-38",
+          "summary": [
+            "The Syrian pound has lost value since the country removed two zeros from its currency in January.",
+            "Euronews reported that authorities had replaced 98% of the banknotes.",
+            "Prices continued to rise despite earlier assurances that the switch would preserve purchasing power."
+          ],
+          "points": {
+            "impact": 30,
+            "personal": 18,
+            "scale": 5,
+            "authority": 13,
+            "longTerm": 10,
+            "corroboration": 0,
+            "novelty": 5
+          },
+          "score": 81,
+          "evidenceHash": "904a75eeb193b1dd567103541577fe5a18b6c34c47a79dc45774fc199ce7f966",
+          "corroboration": null
+        },
+        {
+          "headline": "Chinese government bond yields hit record lows",
+          "date": "2026-12-22",
+          "source": "CNBC Asia",
+          "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+          "summary": [
+            "China’s benchmark ten-year government bond yield fell to about 1.5% as prices climbed.",
+            "CNBC reported that the rally had pushed yields to record lows.",
+            "The decline has raised concerns about prolonged stagnation similar to Japan’s experience."
+          ],
+          "points": {
+            "impact": 23,
+            "personal": 18,
+            "scale": 15,
+            "authority": 13,
+            "longTerm": 6,
+            "corroboration": 0,
+            "novelty": 5
+          },
+          "score": 80,
+          "evidenceHash": "6012d417a5ea265816640d4327529fa764f4a1db9adb41097dbe4564d30db178",
+          "corroboration": null
+        },
+        {
+          "headline": "Chinese companies face attacks on bank payment links",
+          "date": "2026-12-27",
+          "source": "SCMP",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report",
+          "summary": [
+            "Caixin reported that hackers used AI tools to attack connections between company software and Chinese banks.",
+            "The systems allow businesses to submit payments directly to their banks.",
+            "At least one company lost millions of yuan, according to the report cited by the South China Morning Post."
+          ],
+          "points": {
+            "impact": 23,
+            "personal": 20,
+            "scale": 10,
+            "authority": 13,
+            "longTerm": 6,
+            "corroboration": 0,
+            "novelty": 5
+          },
+          "score": 77,
+          "evidenceHash": "2fb4b77bc7923bea89c473887d587690f9853d40c0893e5f49d934e53a7ade1b",
+          "corroboration": null
+        }
+      ]
+    },
+    {
+      "id": "auto",
+      "stories": [
+        {
+          "headline": "Volkswagen exports a China-developed model to Vietnam",
+          "date": "2026-12-25",
+          "source": "CnEVPost",
+          "url": "https://cnevpost.com/2026/12/25/vw-exports-china-developed-id-era-9x-vietnam/?ref=rss",
+          "summary": [
+            "Volkswagen launched the ID. ERA 9X in Vietnam through its Chinese joint venture with SAIC.",
+            "The model uses a range extender to supplement its electric drive.",
+            "It is Volkswagen’s first export of a new energy vehicle developed in China."
+          ],
+          "points": {
+            "impact": 30,
+            "personal": 18,
+            "scale": 15,
+            "authority": 11,
+            "longTerm": 10,
+            "corroboration": 0,
+            "novelty": 5
+          },
+          "score": 89,
+          "evidenceHash": "720bd15ba2493c4e43ead5c9c8d478b8c422c10a94ecfcc5cabab2fdb483940b",
+          "corroboration": null
+        },
+        {
+          "headline": "Ford’s Cologne production shutdown puts 2,300 jobs at stake",
+          "date": "2026-12-26",
+          "source": "Guardian Business",
+          "url": "https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
+          "summary": [
+            "Ford plans to stop building vehicles at its Cologne-Niehl plant in June 2028.",
+            "The Guardian reported that the shutdown will cost 2,300 jobs.",
+            "The move will bring roughly a century of Ford car production in Cologne to a close."
+          ],
+          "points": {
+            "impact": 23,
+            "personal": 20,
+            "scale": 15,
+            "authority": 13,
+            "longTerm": 6,
+            "corroboration": 0,
+            "novelty": 5
+          },
+          "score": 82,
+          "evidenceHash": "84d2c8f3ef24986138457b4589867e88ea4745f3366b7cc488feef2bdfe41d94",
+          "corroboration": null
+        },
+        {
+          "headline": "EU registrations rise 5.6% through November",
+          "date": "2026-12-22",
+          "source": "ACEA",
+          "url": "https://www.acea.auto/pc-registrations/new-car-registrations-5-6-in-november-2026-yearto-date-battery-electric-24-2-market-share/",
+          "summary": [
+            "ACEA recorded 5.6% growth in EU new car registrations over the first eleven months of 2026.",
+            "Battery-electric cars took 24.2% of registrations, up from 16.9% a year earlier.",
+            "Plug-in hybrids accounted for 10.2%, compared with 9.3% in the same period last year."
+          ],
+          "points": {
+            "impact": 23,
+            "personal": 20,
+            "scale": 10,
+            "authority": 15,
+            "longTerm": 6,
+            "corroboration": 0,
+            "novelty": 5
+          },
+          "score": 79,
+          "evidenceHash": "a08bb05cbd62f4d8eddfeaf1dcd557c2dc1254b23660cc123da166df03db3a20",
+          "corroboration": null
+        },
+        {
+          "headline": "Honda and GM wind down joint projects",
+          "date": "2026-12-24",
+          "source": "Just Auto",
+          "url": "https://www.just-auto.com/news/honda-gm-end-25-year-partnership/",
+          "summary": [
+            "Honda and General Motors are ending their remaining joint projects after 25 years of cooperation.",
+            "Nikkei Asia reported that Honda plans to stop producing the Prologue EV by year-end.",
+            "GM builds the vehicle in Mexico using its own platform and batteries."
+          ],
+          "points": {
+            "impact": 23,
+            "personal": 18,
+            "scale": 10,
+            "authority": 11,
+            "longTerm": 6,
+            "corroboration": 0,
+            "novelty": 5
+          },
+          "score": 73,
+          "evidenceHash": "d84db792da72721b4d210cf55b385cf01ee4ce51b66106970d541f081117db5e",
+          "corroboration": null
+        }
+      ]
+    },
+    {
+      "id": "electrification",
+      "stories": [
+        {
+          "headline": "SPC Energy plans sodium-ion production at Porsche’s Cellforce site",
+          "date": "2026-12-22",
+          "source": "Charged EVs",
+          "url": "https://chargedevs.com/newswire/spc-energy-to-produce-sodium-ion-cells-at-porsches-cellforce-battery-plant-in-germany/",
+          "summary": [
+            "SPC Energy plans to invest about €130 million at the Cellforce battery plant in Kirchentellinsfurt.",
+            "The company intends to make cylindrical sodium-ion cells there after Cellforce stopped production.",
+            "The parties are targeting February 2027 for the handover, subject to regulatory approval."
+          ],
+          "points": {
+            "impact": 23,
+            "personal": 20,
+            "scale": 15,
+            "authority": 11,
+            "longTerm": 10,
+            "corroboration": 0,
+            "novelty": 5
+          },
+          "score": 84,
+          "evidenceHash": "37f4d72d9d120fbda6cb6329efe1c4e95e45acb3a609b09b29c7c6540561967e",
+          "corroboration": null
+        },
+        {
+          "headline": "Vishay raises EV component voltage ratings to 3 kV",
+          "date": "2026-12-24",
+          "source": "Charged EVs",
+          "url": "https://chargedevs.com/newswire/vishay-extends-its-automotive-mlcc-series-to-3-kv-for-ev-power-electronics/",
+          "summary": [
+            "Vishay extended its range of ceramic capacitors for high-energy electric vehicle circuits.",
+            "The largest 1812 package now supports up to 3 kV with either C0G or X7R dielectric material.",
+            "The smaller 1206 and 1210 packages reach 1.5 kV with X7R."
+          ],
+          "points": {
+            "impact": 23,
+            "personal": 20,
+            "scale": 10,
+            "authority": 11,
+            "longTerm": 6,
+            "corroboration": 0,
+            "novelty": 5
+          },
+          "score": 75,
+          "evidenceHash": "5087eefa3b88a66206aca3b05289adcee2d28891bd0ed0970e9ce16f537369de",
+          "corroboration": null
+        },
+        {
+          "headline": "BYD’s high-power charging system heads to Manchester",
+          "date": "2026-12-23",
+          "source": "Charged EVs",
+          "url": "https://chargedevs.com/newswire/byd-brings-its-five-minute-flash-ev-chargers-to-the-uk/",
+          "summary": [
+            "Be.EV plans to install BYD Flash chargers at its UK hubs, starting in Manchester.",
+            "A unit can deliver up to 1,500 kW to a single compatible vehicle.",
+            "On-site battery storage lets the station draw much less power from the grid than it delivers during a charging session."
+          ],
+          "points": {
+            "impact": 23,
+            "personal": 20,
+            "scale": 10,
+            "authority": 11,
+            "longTerm": 6,
+            "corroboration": 0,
+            "novelty": 5
+          },
+          "score": 75,
+          "evidenceHash": "366bf1debd60f4203d68d725b6b2599d20cd6a90f566078427658ab6a1f173d9",
+          "corroboration": null
+        },
+        {
+          "headline": "Jaguar restricts I-Pace charging over battery fire risk",
+          "date": "2026-12-22",
+          "source": "electrive",
+          "url": "https://www.electrive.com/2026/12/22/jaguar-i-pace-receives-battery-lock-amid-fire-risk-concerns/",
+          "summary": [
+            "Jaguar Land Rover has told thousands of I-Pace owners that it must permanently limit usable battery capacity.",
+            "The company is using software to restrict charging because of overheating risks above 90%.",
+            "The UK vehicles cited in the report span model years 2019 to 2021."
+          ],
+          "points": {
+            "impact": 23,
+            "personal": 18,
+            "scale": 10,
+            "authority": 11,
+            "longTerm": 6,
+            "corroboration": 0,
+            "novelty": 5
+          },
+          "score": 73,
+          "evidenceHash": "164cc69329bd4d760f94cfdd12fb653428c1f4e5b2e84ee874d8abbf631c28b3",
+          "corroboration": null
+        }
+      ]
+    }
+  ],
+  "executive": {
+    "markets": [
+      "The UK and EU agreed to ease compliance with new origin requirements for electric cars.",
+      "US consumer prices measured by the PCE index rose 3.8% in November from a year earlier.",
+      "India’s central bank bulletin reported that inflation was spreading across more categories and becoming harder to dislodge.",
+      "Weekly index changes — S&P 500 +1.78%, STOXX Europe 600 +2.31%, Nifty 50 -1.74%."
+    ],
+    "automotive": [
+      "Volkswagen launched the ID. ERA 9X in Vietnam through its Chinese joint venture with SAIC.",
+      "SPC Energy plans to invest about €130 million at the Cellforce battery plant in Kirchentellinsfurt.",
+      "EU registrations, year on year (2026-11) — 7.8%."
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+macro	Federal Reserve	https://www.federalreserve.gov/feeds/press_all.xml
+macro	ECB	https://www.ecb.europa.eu/rss/press.html
+macro	IMF	https://www.imf.org/en/News/rss
+macro	CNBC World	https://www.cnbc.com/id/100727362/device/rss/rss.html
+macro	Guardian Business	https://www.theguardian.com/uk/business/rss
+macro	BBC Business	https://feeds.bbci.co.uk/news/business/rss.xml
+americas	CNBC US	https://www.cnbc.com/id/100003114/device/rss/rss.html
+americas	CNBC Tech	https://www.cnbc.com/id/19854910/device/rss/rss.html
+americas	BLS	https://www.bls.gov/feed/bls_latest.rss
+americas	TechCrunch	https://techcrunch.com/feed/
+americas	NVIDIA	https://blogs.nvidia.com/feed/
+americas	Ars Technica	https://feeds.arstechnica.com/arstechnica/index
+europe	DW	https://rss.dw.com/rdf/rss-en-bus
+europe	CNBC Europe	https://www.cnbc.com/id/19794221/device/rss/rss.html
+europe	Euronews	https://www.euronews.com/rss?level=theme&name=business
+europe	European Commission	https://ec.europa.eu/commission/presscorner/api/rss?language=en
+india	PIB	https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3
+india	Economic Times	https://economictimes.indiatimes.com/news/economy/rssfeeds/1373380680.cms
+india	Business Standard	https://www.business-standard.com/rss/economy-policy-102.rss
+india	The Hindu	https://www.thehindu.com/business/Economy/feeder/default.rss
+india	Mint	https://www.livemint.com/rss/economy
+world	CNBC Asia	https://www.cnbc.com/id/19832390/device/rss/rss.html
+world	Bank of Japan	https://www.boj.or.jp/en/rss/whatsnew.xml
+world	Taipei Times	https://www.taipeitimes.com/xml/index.rss
+world	SCMP	https://www.scmp.com/rss/91/feed
+world	Korea Herald	https://www.koreaherald.com/rss/020100000000.xml
+auto	ACEA	https://www.acea.auto/feed/
+auto	Just Auto	https://www.just-auto.com/feed/
+auto	Automotive World	https://www.automotiveworld.com/feed/
+auto	Carscoops	https://www.carscoops.com/feed/
+auto	Autocar	https://www.autocar.co.uk/rss
+auto	The Driven	https://thedriven.io/feed/
+electrification	electrive	https://www.electrive.com/feed/
+electrification	Charged EVs	https://chargedevs.com/feed/
+electrification	CnEVPost	https://cnevpost.com/feed/
+electrification	Electrek	https://electrek.co/feed/
+electrification	InsideEVs	https://insideevs.com/rss/news/all/
+electrification	Electric Cars Report	https://electriccarsreport.com/feed/
